@@ -1,8 +1,8 @@
 {
   "id": "com.fern.ticktick-sync",
-  "version": "0.2.1-beta",
-  "source_url": "https://github.com/atabits/fern-ticktick-sync/releases/download/v0.2.1-beta/plugin.zip",
-  "sha256": "3ecb4c3d97289f55f68c4c577ed8f253c40bb362fe5bef002663b3cf436b884f",
+  "version": "0.2.2-beta",
+  "source_url": "https://github.com/atabits/fern-ticktick-sync/releases/download/v0.2.2-beta/plugin.zip",
+  "sha256": "40d697a16c0f74f57f72944e99f00668dbf04b3f2ea4b7cd8e1fcf1c89fcccfb",
   "homepage": "https://github.com/atabits/fern-ticktick-sync",
   "min_fern_version": "0.2.0",
   "tags": ["sync", "ticktick", "dida365", "oauth"]
