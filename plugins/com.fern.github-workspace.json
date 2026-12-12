@@ -1,0 +1,9 @@
+{
+  "id": "com.fern.github-workspace",
+  "version": "1.0.0",
+  "source_url": "https://github.com/atabits/fern-github-workspace/releases/download/v1.0.0/plugin.zip",
+  "sha256": "378bccac779ea5fb0e7647a9d954cce426fecca5eb9786b906beb926e1e7baf0",
+  "homepage": "https://github.com/atabits/fern-github-workspace",
+  "min_fern_version": "0.4.0",
+  "tags": ["github", "issues", "pull-requests", "sync", "developer"]
+}
