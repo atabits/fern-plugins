@@ -1,0 +1,9 @@
+{
+  "id": "com.ahruslan.fern-github-sync",
+  "version": "0.1.0",
+  "source_url": "https://github.com/ahruslan17/fern-github-sync/releases/download/v0.1.0/plugin.zip",
+  "sha256": "1640bf56fa6993ab6fbdc1494c1d61f0d860a060f7d2447685c52bd29dca5018",
+  "homepage": "https://github.com/ahruslan17/fern-github-sync",
+  "min_fern_version": "0.4.0",
+  "tags": ["sync", "github", "backup", "tasks"]
+}
